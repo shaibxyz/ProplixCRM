@@ -1,0 +1,43 @@
+{
+  "name": "propsync-crm",
+  "version": "1.0.0",
+  "description": "A modern, Privyr-like Real Estate CRM",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "jest",
+    "audit:links": "node scripts/audit-links.mjs"
+  },
+  "keywords": [
+    "crm",
+    "react",
+    "real-estate"
+  ],
+  "author": "AI Studio",
+  "license": "ISC",
+  "dependencies": {
+    "libphonenumber-js": "^1.11.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "jspdf": "^2.5.1",
+    "jspdf-autotable": "^3.8.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.4.6",
+    "@testing-library/react": "^16.0.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/jest": "^29.5.12",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "linkinator": "^4.1.2",
+    "ts-jest": "^29.1.5",
+    "typescript": "^5.5.2",
+    "vite": "^5.4.1"
+  }
+}
